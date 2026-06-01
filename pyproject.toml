@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optix-agent"
+version = "0.1.0"
+description = "Agent-driven automatic optics design system"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "scipy>=1.10.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+geometric = [
+    "optiland>=0.5.0",
+    "torch>=2.0.0",
+]
+fdtd = [
+    "fdtdx[cuda12]",
+    "jax[cuda12]",
+]
+fourier = [
+    "torchoptics>=0.1.0",
+    "torch>=2.0.0",
+]
+optimization = [
+    "pymoo>=0.6.0",
+    "optuna>=3.0.0",
+]
+all = [
+    "optix-agent[geometric,fourier,optimization]",
+]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[project.scripts]
+optix = "optix.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

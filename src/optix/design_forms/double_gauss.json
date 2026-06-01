@@ -1,0 +1,38 @@
+{
+  "name": "double_gauss",
+  "display_name": "Double Gauss",
+  "designer": "Alvan Clark / Paul Rudolph",
+  "year": 1888,
+  "description": "Symmetric 6-element form with two cemented doublets flanking a central stop. Excellent correction at fast apertures. Basis of most f/1.4-f/2.8 normal lenses.",
+  "efl": 50.0,
+  "fno": 2.0,
+  "half_field_deg": 20.0,
+  "wavelengths": [0.4861, 0.5876, 0.6563],
+  "aperture_type": "EPD",
+  "aperture_value": 25.0,
+  "fields": [
+    {"Hx": 0, "Hy": 0},
+    {"Hx": 0, "Hy": 14},
+    {"Hx": 0, "Hy": 20}
+  ],
+  "field_type": "angle",
+  "num_elements": 6,
+  "topology": "++--++",
+  "surfaces": [
+    {"radius": 58.0, "thickness": 5.5, "material": "N-LAK21", "index": 1.6400},
+    {"radius": 300.0, "thickness": 0.5, "material": null},
+    {"radius": 33.0, "thickness": 7.0, "material": "N-LAK9", "index": 1.6910},
+    {"radius": 80.0, "thickness": 2.5, "material": "N-SF11", "index": 1.7847},
+    {"radius": 22.0, "thickness": 5.0, "material": null, "is_stop": true},
+    {"radius": -24.0, "thickness": 2.5, "material": "N-SF11", "index": 1.7847},
+    {"radius": -80.0, "thickness": 6.5, "material": "N-LAK9", "index": 1.6910},
+    {"radius": -30.0, "thickness": 0.5, "material": null},
+    {"radius": -300.0, "thickness": 5.0, "material": "N-LAK21", "index": 1.6400},
+    {"radius": -50.0, "thickness": null, "material": null}
+  ],
+  "glasses": ["N-LAK21", "N-LAK9", "N-SF11", "N-SF11", "N-LAK9", "N-LAK21"],
+  "indices": [1.6400, 1.6910, 1.7847, 1.7847, 1.6910, 1.6400],
+  "v_numbers": [60.08, 54.71, 25.68, 25.68, 54.71, 60.08],
+  "powers": [0.0069, 0.0098, -0.0045, -0.0045, 0.0098, 0.0069],
+  "typical_applications": ["fast normal lens", "SLR standard lens", "cinematography"]
+}

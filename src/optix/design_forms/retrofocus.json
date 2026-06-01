@@ -1,0 +1,36 @@
+{
+  "name": "retrofocus",
+  "display_name": "Retrofocus / Reverse Telephoto",
+  "designer": "Angenieux",
+  "year": 1950,
+  "description": "Negative front group followed by positive rear group. Back focal distance longer than EFL, providing clearance for SLR mirrors. Basis of wide-angle SLR lenses.",
+  "efl": 28.0,
+  "fno": 3.5,
+  "half_field_deg": 32.0,
+  "wavelengths": [0.4861, 0.5876, 0.6563],
+  "aperture_type": "EPD",
+  "aperture_value": 8.0,
+  "fields": [
+    {"Hx": 0, "Hy": 0},
+    {"Hx": 0, "Hy": 22},
+    {"Hx": 0, "Hy": 32}
+  ],
+  "field_type": "angle",
+  "num_elements": 4,
+  "topology": "--++",
+  "surfaces": [
+    {"radius": -80.0, "thickness": 2.0, "material": "N-SF5", "index": 1.6727},
+    {"radius": 40.0, "thickness": 5.0, "material": null},
+    {"radius": -50.0, "thickness": 2.0, "material": "N-SF11", "index": 1.7847},
+    {"radius": 60.0, "thickness": 8.0, "material": null, "is_stop": true},
+    {"radius": 35.0, "thickness": 4.5, "material": "N-LAK9", "index": 1.6910},
+    {"radius": -80.0, "thickness": 1.0, "material": null},
+    {"radius": 25.0, "thickness": 4.0, "material": "N-SK16", "index": 1.6204},
+    {"radius": -120.0, "thickness": null, "material": null}
+  ],
+  "glasses": ["N-SF5", "N-SF11", "N-LAK9", "N-SK16"],
+  "indices": [1.6727, 1.7847, 1.6910, 1.6204],
+  "v_numbers": [32.21, 25.68, 54.71, 60.32],
+  "powers": [-0.0252, -0.0183, 0.0273, 0.0290],
+  "typical_applications": ["wide-angle SLR", "architectural photography", "landscape"]
+}

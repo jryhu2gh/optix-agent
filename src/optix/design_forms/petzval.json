@@ -1,0 +1,36 @@
+{
+  "name": "petzval",
+  "display_name": "Petzval Lens",
+  "designer": "Joseph Petzval",
+  "year": 1840,
+  "description": "Two positive groups separated by a large air space, optionally with a field flattener. Very fast aperture but narrow field. Curved image surface without flattener.",
+  "efl": 100.0,
+  "fno": 1.8,
+  "half_field_deg": 10.0,
+  "wavelengths": [0.4861, 0.5876, 0.6563],
+  "aperture_type": "EPD",
+  "aperture_value": 55.56,
+  "fields": [
+    {"Hx": 0, "Hy": 0},
+    {"Hx": 0, "Hy": 7},
+    {"Hx": 0, "Hy": 10}
+  ],
+  "field_type": "angle",
+  "num_elements": 4,
+  "topology": "++-+",
+  "surfaces": [
+    {"radius": 62.0, "thickness": 8.0, "material": "N-LAK9", "index": 1.6910},
+    {"radius": -200.0, "thickness": 1.0, "material": null},
+    {"radius": -180.0, "thickness": 3.5, "material": "N-SF11", "index": 1.7847, "is_stop": true},
+    {"radius": 62.0, "thickness": 45.0, "material": null},
+    {"radius": 45.0, "thickness": 5.5, "material": "N-LAK34", "index": 1.7293},
+    {"radius": -90.0, "thickness": 1.0, "material": null},
+    {"radius": 200.0, "thickness": 4.0, "material": "N-SK16", "index": 1.6204},
+    {"radius": -65.0, "thickness": null, "material": null}
+  ],
+  "glasses": ["N-LAK9", "N-SF11", "N-LAK34", "N-SK16"],
+  "indices": [1.6910, 1.7847, 1.7293, 1.6204],
+  "v_numbers": [54.71, 25.68, 54.68, 60.32],
+  "powers": [0.0067, -0.0037, 0.0094, 0.0049],
+  "typical_applications": ["portrait lens", "cinema projection", "telescope objective"]
+}

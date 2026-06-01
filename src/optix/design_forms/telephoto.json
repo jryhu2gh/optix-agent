@@ -1,0 +1,36 @@
+{
+  "name": "telephoto",
+  "display_name": "Telephoto",
+  "designer": "Various",
+  "year": 1891,
+  "description": "Positive front group followed by a negative rear group. Total track shorter than EFL (telephoto ratio < 1). Used for long focal length lenses in compact packages.",
+  "efl": 200.0,
+  "fno": 5.6,
+  "half_field_deg": 6.0,
+  "wavelengths": [0.4861, 0.5876, 0.6563],
+  "aperture_type": "EPD",
+  "aperture_value": 35.71,
+  "fields": [
+    {"Hx": 0, "Hy": 0},
+    {"Hx": 0, "Hy": 4},
+    {"Hx": 0, "Hy": 6}
+  ],
+  "field_type": "angle",
+  "num_elements": 4,
+  "topology": "++--",
+  "surfaces": [
+    {"radius": 85.0, "thickness": 7.0, "material": "N-LAK9", "index": 1.6910},
+    {"radius": -300.0, "thickness": 1.0, "material": null},
+    {"radius": 70.0, "thickness": 5.5, "material": "N-SK16", "index": 1.6204, "is_stop": true},
+    {"radius": 500.0, "thickness": 50.0, "material": null},
+    {"radius": -60.0, "thickness": 2.5, "material": "N-SF11", "index": 1.7847},
+    {"radius": 120.0, "thickness": 1.0, "material": null},
+    {"radius": -50.0, "thickness": 2.5, "material": "N-SF5", "index": 1.6727},
+    {"radius": -200.0, "thickness": null, "material": null}
+  ],
+  "glasses": ["N-LAK9", "N-SK16", "N-SF11", "N-SF5"],
+  "indices": [1.6910, 1.6204, 1.7847, 1.6727],
+  "v_numbers": [54.71, 60.32, 25.68, 32.21],
+  "powers": [0.0049, 0.0053, -0.0073, -0.0036],
+  "typical_applications": ["telephoto photography", "long focal length", "sports/wildlife"]
+}

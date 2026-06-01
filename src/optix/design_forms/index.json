@@ -1,0 +1,47 @@
+{
+  "description": "Known design form catalog for synthesis validation",
+  "forms": {
+    "cooke_triplet": {
+      "display_name": "Cooke Triplet",
+      "num_elements": 3,
+      "topology": "+-+",
+      "typical_fno": "3.5-5.6",
+      "typical_field": "20-25 deg half-field"
+    },
+    "tessar": {
+      "display_name": "Tessar",
+      "num_elements": 4,
+      "topology": "+-+-",
+      "typical_fno": "2.8-4.5",
+      "typical_field": "20-25 deg half-field"
+    },
+    "double_gauss": {
+      "display_name": "Double Gauss",
+      "num_elements": 6,
+      "topology": "++--++",
+      "typical_fno": "1.4-2.8",
+      "typical_field": "18-22 deg half-field"
+    },
+    "petzval": {
+      "display_name": "Petzval Lens",
+      "num_elements": 4,
+      "topology": "++-+",
+      "typical_fno": "1.0-2.5",
+      "typical_field": "8-12 deg half-field"
+    },
+    "telephoto": {
+      "display_name": "Telephoto",
+      "num_elements": 4,
+      "topology": "++--",
+      "typical_fno": "4.0-8.0",
+      "typical_field": "4-8 deg half-field"
+    },
+    "retrofocus": {
+      "display_name": "Retrofocus",
+      "num_elements": 4,
+      "topology": "--++",
+      "typical_fno": "2.8-4.0",
+      "typical_field": "28-35 deg half-field"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "tessar",
+  "display_name": "Tessar",
+  "designer": "Paul Rudolph (Zeiss)",
+  "year": 1902,
+  "description": "4-element design with a rear cemented doublet replacing the rear positive singlet of a Cooke Triplet. Better correction of astigmatism and field curvature.",
+  "efl": 50.0,
+  "fno": 3.5,
+  "half_field_deg": 22.0,
+  "wavelengths": [0.4861, 0.5876, 0.6563],
+  "aperture_type": "EPD",
+  "aperture_value": 14.29,
+  "fields": [
+    {"Hx": 0, "Hy": 0},
+    {"Hx": 0, "Hy": 15},
+    {"Hx": 0, "Hy": 22}
+  ],
+  "field_type": "angle",
+  "num_elements": 4,
+  "topology": "+-+-",
+  "surfaces": [
+    {"radius": 30.5, "thickness": 3.8, "material": "N-LAK9", "index": 1.6910},
+    {"radius": 140.0, "thickness": 5.5, "material": null},
+    {"radius": -45.0, "thickness": 1.5, "material": "N-SF5", "index": 1.6727, "is_stop": true},
+    {"radius": 30.0, "thickness": 4.0, "material": null},
+    {"radius": 80.0, "thickness": 3.5, "material": "N-SK16", "index": 1.6204},
+    {"radius": -30.0, "thickness": 0.2, "material": null},
+    {"radius": -30.0, "thickness": 1.5, "material": "N-SF2", "index": 1.6477},
+    {"radius": -200.0, "thickness": null, "material": null}
+  ],
+  "glasses": ["N-LAK9", "N-SF5", "N-SK16", "N-SF2"],
+  "indices": [1.6910, 1.6727, 1.6204, 1.6477],
+  "v_numbers": [54.71, 32.21, 60.32, 33.85],
+  "powers": [0.0128, -0.0240, 0.0152, -0.0048],
+  "typical_applications": ["normal lens", "enlarger lens", "compact photography"]
+}
